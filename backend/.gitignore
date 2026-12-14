@@ -1,0 +1,23 @@
+# Secrets — never commit the real key.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/

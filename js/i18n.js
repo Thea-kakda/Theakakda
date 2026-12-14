@@ -156,6 +156,7 @@
 
       "projects.view": "View Project",
       "projects.viewDemo": "View Live Demo",
+      "projects.viewSource": "View Source Code",
       "projects.viewFigma": "View Figma Design",
       "projects.viewPrototype": "View Figma Prototype",
       "projects.viewApiDocs": "Download API Documentation",
@@ -370,6 +371,7 @@
 
       "projects.view": "មើលគម្រោង",
       "projects.viewDemo": "មើល Live Demo",
+      "projects.viewSource": "មើលកូដ",
       "projects.viewFigma": "មើលការរចនា Figma",
       "projects.viewPrototype": "មើល Figma Prototype",
       "projects.viewApiDocs": "ទាញយកឯកសារ API (Swagger)",
