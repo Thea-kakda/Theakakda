@@ -50,12 +50,30 @@ def get_client() -> genai.Client:
     return _client
 
 
-async def generate(prompt: str, system_instruction: str) -> str:
-    """Send one turn to Gemini and return the text reply.
+def _build_contents(prompt: str, history: list[dict[str, str]] | None):
+    """Build single-turn string or multi-turn Content list cleanly."""
+    if not history:
+        return prompt
+    contents: list[types.Content] = []
+    for turn in history:
+        raw_role = turn.get("role", "user")
+        role = "model" if raw_role in ("assistant", "model") else "user"
+        text = turn.get("text", "")
+        if text:
+            contents.append(types.Content(role=role, parts=[types.Part.from_text(text=text)]))
+    contents.append(types.Content(role="user", parts=[types.Part.from_text(text=prompt)]))
+    return contents
 
-    ``prompt`` is the trusted context plus the visitor's UNTRUSTED message, already
-    assembled by the service. The visitor's original Unicode is preserved (no
-    pre-translation). Raises a :class:`GeminiError` subclass on any failure.
+
+async def generate(
+    prompt: str,
+    system_instruction: str,
+    history: list[dict[str, str]] | None = None,
+) -> str:
+    """Send current visitor turn (with optional bounded history) to Gemini.
+
+    ``system_instruction`` holds trusted portfolio context; ``prompt`` and
+    ``history`` are kept strictly in user/model content turns.
     """
     client = get_client()
     config = types.GenerateContentConfig(
@@ -63,11 +81,12 @@ async def generate(prompt: str, system_instruction: str) -> str:
         temperature=settings.temperature,
         max_output_tokens=settings.max_output_tokens,
     )
+    contents = _build_contents(prompt, history)
     try:
         response = await asyncio.wait_for(
             client.aio.models.generate_content(
                 model=settings.gemini_model,
-                contents=prompt,
+                contents=contents,
                 config=config,
             ),
             timeout=settings.outbound_timeout,
@@ -87,7 +106,6 @@ async def generate(prompt: str, system_instruction: str) -> str:
 
 def _extract_text(response) -> str:
     """Best-effort text extraction that tolerates blocked/absent candidates."""
-    # The SDK exposes a convenience `.text`; fall back to the candidate parts.
     try:
         direct = getattr(response, "text", None)
         if direct:

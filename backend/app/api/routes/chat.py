@@ -72,7 +72,8 @@ async def chat(payload: ChatRequest, request: Request):
         )
 
     try:
-        result = await service.answer(payload.message, payload.lang)
+        history_dicts = [{"role": t.role, "text": t.text} for t in payload.history]
+        result = await service.answer(payload.message, payload.lang, history=history_dicts)
     except NotConfiguredError:
         return JSONResponse(
             status_code=status.HTTP_503_SERVICE_UNAVAILABLE,

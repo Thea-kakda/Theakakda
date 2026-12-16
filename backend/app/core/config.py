@@ -11,7 +11,7 @@ import os
 from dataclasses import dataclass, field
 
 # backend/ is three levels up from this file (app/core/config.py).
-_BACKEND_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+_BACKEND_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 _REPO_ROOT = os.path.dirname(_BACKEND_DIR)
 
 try:  # Load .env without overriding explicitly set process env vars.

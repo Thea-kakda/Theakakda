@@ -52,8 +52,8 @@ def fake_gemini(monkeypatch):
     """
     state: dict = {"calls": [], "impl": None}
 
-    async def _generate(prompt: str, system_instruction: str) -> str:
-        state["calls"].append({"prompt": prompt, "system": system_instruction})
+    async def _generate(prompt: str, system_instruction: str, history: list | None = None) -> str:
+        state["calls"].append({"prompt": prompt, "system": system_instruction, "history": history})
         impl = state["impl"]
         if isinstance(impl, Exception):
             raise impl

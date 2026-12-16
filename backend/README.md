@@ -27,8 +27,8 @@ backend/
 │   └── llm/
 │       ├── gemini_client.py   ONLY module that calls Gemini (typed errors, timeout)
 │       ├── prompts.py         Server-side system instruction + language policy
-│       ├── portfolio_context.py  Trusted portfolio facts (never edited by visitors)
-│       └── service.py         Composes instruction+context, preserves visitor Unicode
+│       ├── portfolio_context.py  Loads & retrieves facts from ../data/portfolio-kb.json
+│       └── service.py         Composes instruction+context, handles history & EN/KM
 ├── tests/                    pytest suite (Gemini always mocked)
 ├── .env.example  .gitignore  requirements.txt  README.md
 ```
@@ -81,7 +81,7 @@ uvicorn app.main:app --reload --port 8000
 Interactive docs (Swagger UI): **http://localhost:8000/docs**
 
 By default the app also serves the static portfolio from the **same origin**
-(only `index.html`, `/css`, `/js`, `/assets` — never `backend/` or `.env`), so you
+(only `index.html`, `/css`, `/js`, `/assets`, `/data` — never `backend/` or `.env`), so you
 can open **http://localhost:8000/** and use the chatbot without CORS setup.
 Set `ENABLE_STATIC=0` in `.env` if you host the front-end separately.
 
@@ -89,9 +89,13 @@ Set `ENABLE_STATIC=0` in `.env` if you host the front-end separately.
 
 `POST /api/assistant/chat`
 
-Request:
+Request (supports optional bounded `history` up to 20 turns / 12,000 chars):
 ```json
-{ "message": "តើអ្នកអភិវឌ្ឍន៍នេះមានជំនាញអ្វីខ្លះ?", "lang": "km" }
+{
+  "message": "តើអ្នកអភិវឌ្ឍន៍នេះមានជំនាញអ្វីខ្លះ?",
+  "lang": "km",
+  "history": []
+}
 ```
 Response:
 ```json

@@ -667,6 +667,16 @@
                       <i data-lucide="arrow-up-right" aria-hidden="true"
                         style="width:16px;height:16px"></i>
                     </a>
+                    <a
+                      href="https://www.figma.com/proto/pKhP9aOheH8HRAxFhe5Maw/Untitled?node-id=25-7655&t=97qSPtOrE54YwjwC-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A7655&show-proto-sidebar=1"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link-arrow"
+                    >
+                      <span data-i18n="projects.viewFigmaPrototype">View Figma Prototype</span>
+                      <i data-lucide="arrow-up-right" aria-hidden="true"
+                        style="width:16px;height:16px"></i>
+                    </a>
                   </div>
                 </div>
               </article>
@@ -948,7 +958,7 @@
         <div class="avatar"><i data-lucide="bot" style="width:20px;height:20px"></i></div>
         <div>
           <div class="chat-title" data-i18n="chat.title">KAKDA AI Assistant</div>
-          <div class="chat-status"><span class="dot-live" aria-hidden="true"></span><span data-i18n="chat.status">Online &amp; ready to chat</span></div>
+          <div class="chat-status"><span class="dot-live" aria-hidden="true"></span><span id="chat-status-text" data-i18n="chat.status">Online &amp; ready to chat</span></div>
         </div>
       </div>
       <div style="display:flex;gap:4px">
@@ -959,14 +969,14 @@
     <div id="chat-body" class="chat-body scroll-area" role="log" aria-live="polite" aria-label="Chat messages" data-i18n-aria-label="chat.body.aria">
       <div class="msg-row bot">
         <div class="avatar"><i data-lucide="bot" style="width:18px;height:18px"></i></div>
-        <div><div class="bubble-bot" data-i18n="chat.greet">Hi! I'm Kakda's AI assistant. Ask me about his skills, projects, certificates, experience or how to contact him.</div></div>
+        <div><div class="bubble-bot" data-i18n="chat.greet">Hi! I'm Kakda's AI assistant. Ask me about his skills, projects, education, certificates, experience, or how to contact him.</div></div>
       </div>
     </div>
     <div class="chat-suggestions">
-      <button type="button" class="suggestion" onclick="sendQuickMessage('What are your top skills?')" data-i18n="chat.sug1">Skills?</button>
-      <button type="button" class="suggestion" onclick="sendQuickMessage('Are you available for freelance?')" data-i18n="chat.sug2">Freelance?</button>
-      <button type="button" class="suggestion" onclick="sendQuickMessage('Show me your projects')" data-i18n="chat.sug3">Projects</button>
-      <button type="button" class="suggestion" onclick="sendQuickMessage('How can I contact you?')" data-i18n="chat.sug4">Contact?</button>
+      <button type="button" class="suggestion" data-suggest-prompt="chat.sug1.prompt" data-i18n="chat.sug1">Skills?</button>
+      <button type="button" class="suggestion" data-suggest-prompt="chat.sug2.prompt" data-i18n="chat.sug2">Freelance?</button>
+      <button type="button" class="suggestion" data-suggest-prompt="chat.sug3.prompt" data-i18n="chat.sug3">Projects</button>
+      <button type="button" class="suggestion" data-suggest-prompt="chat.sug4.prompt" data-i18n="chat.sug4">Contact?</button>
     </div>
     <form id="chat-form" class="chat-form">
       <input type="text" id="chat-input" class="chat-input" placeholder="Type a message..." data-i18n-placeholder="chat.placeholder" autocomplete="off" aria-label="Message" data-i18n-aria-label="chat.input.aria">

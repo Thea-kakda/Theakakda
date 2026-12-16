@@ -234,4 +234,8 @@ body.nav-locked { overflow: hidden; }
 .chat-body .msg-row.bot .avatar { width: 30px; height: 30px; border-radius: 50%; flex: none; display: grid; place-items: center; background: rgba(0,229,255,.12); border: 1px solid var(--line-accent); color: var(--brand-accent); }
 .bubble-bot ul { margin: 6px 0 0; padding-left: 18px; list-style: disc; display: grid; gap: 3px; }
 .bubble-bot code { background: var(--surface-3); padding: 1px 5px; border-radius: 4px; font-size: var(--fs-200); }
+.bubble-bot .chat-link { color: var(--brand-accent); text-decoration: underline; word-break: break-word; }
+.msg-mode { font-size: 11px; padding: 1px 7px; border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface-3); color: var(--text-muted); }
+.msg-mode.is-gemini { border-color: var(--line-accent); color: var(--brand-accent); }
+.msg-mode.is-local { color: var(--text-faint); }
 

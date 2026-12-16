@@ -70,7 +70,7 @@ def _mount_static() -> None:
     if not os.path.isdir(root):
         return
     # Mount ONLY known, safe asset subdirectories (never backend/ or .env).
-    for sub in ("css", "js", "assets"):
+    for sub in ("css", "js", "assets", "data"):
         target = os.path.join(root, sub)
         if os.path.isdir(target):
             app.mount(f"/{sub}", StaticFiles(directory=target), name=sub)
