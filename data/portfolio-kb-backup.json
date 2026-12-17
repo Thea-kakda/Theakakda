@@ -1,0 +1,462 @@
+{
+  "version": "1.0.0",
+  "owner": "Thea Kakda",
+  "languages": {
+    "supported": ["en", "km"],
+    "default": "en",
+    "policy": {
+      "en": "Supports English, Khmer, and mixed Khmer/English technical queries while preserving technical terms (Spring Boot, React, PostgreSQL, Java, REST API, Docker, Figma, etc.).",
+      "km": "គាំទ្រការសន្ទនាជាភាសាអង់គ្លេស ភាសាខ្មែរ និងសំណួរបច្ចេកទេសលាយខ្មែរ-អង់គ្លេស ដោយរក្សាពាក្យបច្ចេកទេសដូចជា Spring Boot, React, PostgreSQL, Java, REST API និង Figma ឱ្យត្រឹមត្រូវ។"
+    }
+  },
+  "profile": {
+    "full_name": "Thea Kakda",
+    "khmer_name": "ធា​​ កក្កដា",
+    "title": "Full-Stack Developer & Network Enthusiast",
+    "portfolio_roles": [
+      "Full Stack Developer",
+      "Database Designer",
+      "Network Engineer",
+      "ERP System Developer"
+    ],
+    "location": "Phnom Penh, Cambodia",
+    "academic_summary": "Computer Science student at Royal University of Phnom Penh (RUPP), Year 4, Semester 2 (2023–2026).",
+    "summary": {
+      "en": "**Thea Kakda** is a **Full-Stack Developer & Network Enthusiast** based in **Phnom Penh, Cambodia**. He is currently a **Year 4, Semester 2** Computer Science student at the **Royal University of Phnom Penh (RUPP)** (2023–2026) and works across full-stack web development, backend APIs (Java/Spring Boot, PHP/Laravel), database design (PostgreSQL, MySQL, SQL Server, ERD/DBML), UI/UX prototyping (Figma), and computer networking (Cisco, MikroTik, Linux).",
+      "km": "**ធា​​ កក្កដា (Thea Kakda)** គឺជា **Full-Stack Developer & Network Enthusiast** រស់នៅ **រាជធានីភ្នំពេញ ប្រទេសកម្ពុជា**។ បច្ចុប្បន្នគាត់ជានិស្សិតជំនាញវិទ្យាសាស្ត្រកុំព្យូទ័រ (Computer Science) **ឆ្នាំទី ៤ ឆមាសទី ២** នៅ **សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ (RUPP)** (២០២៣–២០២៦) និងមានជំនាញផ្នែកអភិវឌ្ឍន៍ Web Full-Stack, Backend API (Java/Spring Boot, PHP/Laravel), ការរចនាមូលដ្ឋានទិន្នន័យ (PostgreSQL, MySQL, SQL Server, ERD/DBML), UI/UX (Figma) និងបណ្ដាញកុំព្យូទ័រ (Cisco, MikroTik, Linux)។"
+    },
+    "keywords": ["who", "kakda", "thea kakda", "about", "profile", "bio", "introduce", "background", "នរណា", "ជានរណា", "អំពី", "ប្រវត្តិ"]
+  },
+  "education": [
+    {
+      "id": "rupp",
+      "institution": "Royal University of Phnom Penh (RUPP)",
+      "degree": "Bachelor's Degree in Computer Science",
+      "period": "2023–2026",
+      "status": "Year 4, Semester 2",
+      "verified_note": "Confirmed current university study dates and academic year/semester.",
+      "summary": {
+        "en": "**Royal University of Phnom Penh (RUPP)** — Bachelor of Computer Science (**2023–2026**, currently **Year 4, Semester 2**).",
+        "km": "**សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ (RUPP)** — បរិញ្ញាបត្រវិទ្យាសាស្ត្រកុំព្យូទ័រ (**២០២៣–២០២៦**, បច្ចុប្បន្ន **ឆ្នាំទី ៤ ឆមាសទី ២**)។"
+      }
+    },
+    {
+      "id": "high_school",
+      "institution": "Techo Hun Sen Suong High School",
+      "degree": "High School Diploma (Science Track)",
+      "period": "2015–2022",
+      "status": "Completed",
+      "summary": {
+        "en": "**Techo Hun Sen Suong High School** — High School Diploma, Science track (**2015–2022**).",
+        "km": "**វិទ្យាល័យតេជោហ៊ុនសែនសួង** — សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ ផ្នែកវិទ្យាសាស្ត្រ (**២០១៥–២០២២**)។"
+      }
+    }
+  ],
+  "training": [
+    {
+      "id": "etec",
+      "institution": "ETEC Center",
+      "period": "2023–2025",
+      "distinct_note": "ETEC Center is a separate technical training institution from JomNumTech Online School.",
+      "subjects": ["UI/UX Design", "Front-End Development", "Back-End Development", "Networking"],
+      "notes": "Completed short courses at ETEC Center covering UI/UX, Front-End Development, Back-End Development (scholarship mentioned on CV), and Networking.",
+      "summary": {
+        "en": "**ETEC Center (2023–2025)**: Technical training in **UI/UX Design**, **Front-End Development**, **Back-End Development**, and **Networking** (Cisco, MikroTik, Linux, Wireshark).",
+        "km": "**មជ្ឈមណ្ឌល ETEC (ETEC Center, ២០២៣–២០២៥)**៖ ការបណ្ដុះបណ្ដាលផ្នែក **UI/UX Design**, **Front-End Development**, **Back-End Development** និង **Networking** (Cisco, MikroTik, Linux, Wireshark)។"
+      },
+      "keywords": ["etec", "etec center"]
+    },
+    {
+      "id": "jomnumtech",
+      "institution": "JomNumTech Online School",
+      "period": "2025–2026",
+      "distinct_note": "JomNumTech Online School is a separate scholarship-supported training institution from ETEC Center.",
+      "subjects": ["Database Modeling", "Java Programming", "Python Programming"],
+      "notes": "Scholarship-supported training. Completed Database Modeling (Conceptual, Logical, Physical, ERD, DBML, Normalization, SQL Design) and Java Programming; continuing Python Programming.",
+      "summary": {
+        "en": "**JomNumTech Online School (2025–2026, Scholarship-Supported)**: Separate training program covering **Database Modeling** (ERD, DBML, Normalization, SQL), **Java Programming**, and **Python Programming**.",
+        "km": "**សាលាអនឡាញ JomNumTech (JomNumTech Online School, ២០២៥–២០២៦, ទទួលអាហារូបករណ៍)**៖ វគ្គសិក្សាដាច់ដោយឡែកពី ETEC លើផ្នែក **Database Modeling** (ERD, DBML, Normalization, SQL), **Java Programming** និងកំពុងបន្ត **Python Programming**។"
+      },
+      "keywords": ["jomnumtech", "jomnum tech", "python", "database modeling"]
+    }
+  ],
+  "skills": {
+    "summary": {
+      "en": "Kakda's verified skills span **8 areas**:\n- **Frontend**: Next.js, React.js, Vue.js, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Vite\n- **Backend**: Java, Spring Boot, PHP, Laravel, REST API, Swagger / OpenAPI\n- **Programming Languages**: Java, PHP, JavaScript, TypeScript, Python, C / C++, SQL\n- **Database Management**: PostgreSQL, MySQL, SQL Server, SQLite, DBML, ERD, Normalization, SQL Query Optimization\n- **Networking**: Cisco, MikroTik (RouterOS / MTCNA), Linux (including Kali Linux basics), Wireshark, EVE-NG, Subnetting / NAT\n- **UI/UX Design**: Figma, V0, Adobe XD, Adobe Photoshop, Wireframing & Prototyping\n- **Development Tools**: Git, GitHub, Swagger / OpenAPI, automated testing (Java Console 44 automated tests)\n- **AI & Automation**: DeepSeek, Gemini, OpenAI, Claude, Cursor, Qoder, GitHub Copilot, V0",
+      "km": "ជំនាញដែលបានផ្ទៀងផ្ទាត់របស់ Kakda គ្របដណ្ដប់ **៨ ផ្នែក**៖\n- **Frontend**: Next.js, React.js, Vue.js, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Vite\n- **Backend**: Java, Spring Boot, PHP, Laravel, REST API, Swagger / OpenAPI\n- **ភាសាកម្មវិធី (Programming Languages)**: Java, PHP, JavaScript, TypeScript, Python, C / C++, SQL\n- **Database Management**: PostgreSQL, MySQL, SQL Server, SQLite, DBML, ERD, Normalization, SQL Query Optimization\n- **Networking**: Cisco, MikroTik (RouterOS / MTCNA), Linux, Wireshark, EVE-NG, Subnetting / NAT\n- **UI/UX Design**: Figma, V0, Adobe XD, Adobe Photoshop, Wireframing & Prototyping\n- **ឧបករណ៍អភិវឌ្ឍន៍ (Dev Tools)**: Git, GitHub, Swagger / OpenAPI\n- **AI & Automation**: DeepSeek, Gemini, OpenAI, Claude, Cursor, Qoder, GitHub Copilot, V0"
+    },
+    "categories": {
+      "frontend": {
+        "label": "Frontend Development",
+        "items": ["Next.js", "React.js", "Vue.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Bootstrap", "Tailwind CSS", "Vite"],
+        "evidence": "index.html skills & projects (DashStack, ShopHub, Café Customer Web App, Café Staff POS), CV"
+      },
+      "backend": {
+        "label": "Backend Development",
+        "items": ["Java", "Spring Boot", "PHP", "Laravel", "REST API", "Swagger / OpenAPI 3.1", "Role-Based Access Control (RBAC)"],
+        "evidence": "index.html skills & Smart Coffee & Bakery API, swagger.pdf, CV (7SEVEN E-Com REST API Laravel 12)"
+      },
+      "programming_languages": {
+        "label": "Programming Languages",
+        "items": ["Java", "PHP", "JavaScript", "TypeScript", "Python (studying at JomNumTech)", "C / C++ (OOP coursework)", "SQL"],
+        "evidence": "index.html skills/certificates/experience, CV"
+      },
+      "database": {
+        "label": "Database Management",
+        "items": ["PostgreSQL", "MySQL", "SQL Server", "SQLite", "DBML", "ERD Design", "Database Normalization", "SQL Query Optimization"],
+        "evidence": "index.html about/skills/tech, JomNumTech curriculum, Smart Coffee ERP, CV"
+      },
+      "networking": {
+        "label": "Networking",
+        "items": ["Cisco (Packet Tracer / CCNA coursework)", "MikroTik (RouterOS / MTCNA coursework)", "Linux", "Wireshark", "EVE-NG", "Subnetting & NAT", "Hardware & System Installation"],
+        "evidence": "index.html skills/tech/certificates, CV"
+      },
+      "ui_ux": {
+        "label": "UI/UX Design",
+        "items": ["Figma", "V0", "Adobe XD", "Adobe Photoshop", "Prototyping & Wireframing"],
+        "evidence": "index.html skills/KOFE/Mobile Cafe App, CV"
+      },
+      "dev_tools": {
+        "label": "Software Development Tools",
+        "items": ["Git", "GitHub", "Swagger / OpenAPI", "Vite", "Automated Testing (44 unit/automated tests in Java Inventory)"],
+        "evidence": "index.html, repository files, swagger.pdf"
+      },
+      "ai_automation": {
+        "label": "AI & Automation",
+        "items": ["Gemini", "DeepSeek", "OpenAI", "Claude", "Cursor", "Qoder", "GitHub Copilot", "V0"],
+        "evidence": "index.html AI Tools card, backend Google Gemini integration"
+      }
+    }
+  },
+  "projects": {
+    "overview": {
+      "en": "Kakda's portfolio highlights **6 featured projects**, plus additional academic/personal projects and CV practice work:\n\n**Featured Portfolio Projects**:\n- **DashStack — Admin Dashboard** (Next.js / React admin dashboard UI; live demo & GitHub)\n- **ShopHub — E-commerce Storefront** (Next.js responsive storefront; live demo & GitHub)\n- **KOFE — Café Ordering & Owner Management UI/UX** (Figma & Photoshop mobile café UX/UI concept)\n- **Smart Coffee & Bakery — Backend API** (Java, Spring Boot, PostgreSQL, REST API & OpenAPI/Swagger; GitHub & Swagger PDF)\n- **Café Customer Web App** (Next.js customer ordering web app; live demo & GitHub)\n- **Café Staff POS Web App** (React.js + Vite staff POS web app; demo on request)\n\n**Projects & Academic Experience**:\n- **Smart Coffee & Bakery ERP** (Full-Stack Developer, 2026 — Present)\n- **Java Inventory Management System** (Personal Java console app, CSV storage, 44 automated tests, 2026)\n- **Mobile Cafe App — RUPP Academic Team Project** (Team Lead / UI-UX & Requirements, 8-member team, 2026)\n- **Personal Portfolio Website** (Bilingual EN/KM HTML/CSS/JS + Chart.js Dashboard + FastAPI Gemini Assistant)",
+      "km": "Portfolio របស់ Kakda បង្ហាញ **គម្រោងលេចធ្លោចំនួន ៦** រួមជាមួយគម្រោងសិក្សា និងបទពិសោធន៍បន្ថែម៖\n\n**គម្រោងលេចធ្លោ (Featured Projects)**៖\n- **DashStack — Admin Dashboard** (Next.js / React dashboard; មាន Live Demo និង GitHub)\n- **ShopHub — E-commerce Storefront** (Next.js គេហទំព័រហាងអនឡាញ; មាន Live Demo និង GitHub)\n- **KOFE — Café Ordering & Owner Management UI/UX** (ការរចនា Figma និង Photoshop សម្រាប់អតិថិជន និងម្ចាស់ហាង)\n- **Smart Coffee & Bakery — Backend API** (Java, Spring Boot, PostgreSQL, REST API និង Swagger/OpenAPI; មាន GitHub និង Swagger PDF)\n- **Café Customer Web App** (កម្មវិធី Web សម្រាប់អតិថិជនដោយ Next.js; មាន Live Demo និង GitHub)\n- **Café Staff POS Web App** (កម្មវិធី Web POS សម្រាប់បុគ្គលិកដោយ React.js + Vite; ស្នើសុំ Demo តាមទំនាក់ទំនង)\n\n**គម្រោង និងបទពិសោធន៍សិក្សា**៖\n- **Smart Coffee & Bakery ERP** (Full-Stack Developer, ២០២៦ — បច្ចុប្បន្ន)\n- **Java Inventory Management System** (កម្មវិធី Java console, CSV, តេស្តស្វ័យប្រវត្តិ ៤៤ ករណី, ២០២៦)\n- **Mobile Cafe App — RUPP Academic Team Project** (Team Lead / UI-UX & Requirements, ក្រុមនិស្សិត ៨ នាក់, ២០២៦)\n- **Personal Portfolio Website** (គេហទំព័រ Portfolio ២ ភាសា EN/KM + ក្រាហ្វិក Chart.js + FastAPI Gemini AI Assistant)"
+    },
+    "items": [
+      {
+        "id": "smart_coffee_erp",
+        "group": "experience_and_academic",
+        "name": "Smart Coffee & Bakery ERP",
+        "period": "2026 — Present",
+        "role": "Full-Stack Developer (Personal Software Development Project)",
+        "status": "In active development (2026 — Present); Customer Web App demo and Backend API repo/Swagger docs published; Staff POS demo available by request.",
+        "stack": ["Java", "Spring Boot", "Next.js", "React.js", "Vite", "PostgreSQL", "REST API", "Swagger / OpenAPI 3.1", "Role-Based Access Control"],
+        "purpose": "A comprehensive coffee shop and bakery management platform uniting customer ordering, staff POS, kitchen/barista production, management dashboard, and inventory workflows.",
+        "features": [
+          "Backend REST APIs with JWT authentication, customer profiles, stores, categories, customized products, and store catalog",
+          "Inventory management, stock tracking, units of measure, and audit logs",
+          "Cart, order management, promotions, and loyalty points",
+          "Payments supporting KHQR and Cash with verification",
+          "Kitchen/barista production ticket workflow (start / ready)",
+          "Role-Based Access Control (RBAC), Management Dashboard, Staff POS tablet/web interface, and Customer Web storefront"
+        ],
+        "links": {
+          "backend_repo": "https://github.com/Thea-kakda/Sys_Smart_Cafe_Backend",
+          "api_docs": "./assets/CV/swagger.pdf",
+          "customer_demo": "https://smart-coffee-customer.vercel.app/",
+          "customer_repo": "https://github.com/Thea-kakda/smart_coffee_Customer"
+        },
+        "source": "index.html, TheaKakda_CV.pdf.pdf, assets/CV/swagger.pdf",
+        "keywords": ["smart coffee", "bakery", "erp", "khqr", "barista", "kitchen", "loyalty", "pos", "កាហ្វេ", "នំប៉័ង"],
+        "summary": {
+          "en": "**Smart Coffee & Bakery ERP** (`2026 — Present`) is Kakda's flagship personal full-stack project:\n- **Stack**: Java, Spring Boot, Next.js, React.js, Vite, PostgreSQL, REST API, Swagger/OpenAPI 3.1.\n- **Modules**: Authentication & RBAC, stores/catalog/products, inventory & units of measure, shopping cart & orders, **KHQR & cash payments**, promotions, loyalty points, kitchen/barista production tickets, audit logs, Management Dashboard, Customer Web App, and Staff POS Web App.\n- **Links**: [Backend GitHub](https://github.com/Thea-kakda/Sys_Smart_Cafe_Backend) · [Customer Live Demo](https://smart-coffee-customer.vercel.app/) · API Docs (`./assets/CV/swagger.pdf`).",
+          "km": "**Smart Coffee & Bakery ERP** (`២០២៦ — បច្ចុប្បន្ន`) គឺជាគម្រោង Full-Stack ចម្បងរបស់ Kakda៖\n- **បច្ចេកវិទ្យា (Stack)**៖ Java, Spring Boot, Next.js, React.js, Vite, PostgreSQL, REST API, Swagger/OpenAPI 3.1។\n- **មុខងារសំខាន់ៗ**៖ Authentication និង RBAC, ការគ្រប់គ្រងហាង/ផលិតផល, សារពើភ័ណ្ឌ (Inventory), កន្ត្រកទិញ និងការបញ្ជាទិញ, **ការទូទាត់ KHQR និងសាច់ប្រាក់**, ប្រូម៉ូសិន និងពិន្ទុ Loyalty, ការផលិតក្នុងផ្ទះបាយ/Barista, ផ្ទាំងគ្រប់គ្រង (Dashboard), កម្មវិធីអតិថិជន (Customer Web) និង Staff POS។\n- **តំណភ្ជាប់**៖ Backend GitHub (`Sys_Smart_Cafe_Backend`), Customer Demo (`smart-coffee-customer.vercel.app`), និង Swagger Docs (`./assets/CV/swagger.pdf`)។"
+        }
+      },
+      {
+        "id": "smart_coffee_backend_api",
+        "group": "featured_portfolio",
+        "name": "Smart Coffee & Bakery — Backend API",
+        "period": "2026 — Present",
+        "role": "Backend & System Architect (Personal Project)",
+        "status": "In development; Swagger OpenAPI 3.1 documentation and GitHub repository published.",
+        "stack": ["Java", "Spring Boot", "PostgreSQL", "REST API", "Swagger / OpenAPI 3.1"],
+        "purpose": "Backend API and system architecture powering customer ordering, staff POS, management, and inventory workflows.",
+        "features": [
+          "18 controller groups documented in OpenAPI 3.1 (auth, customer-profile, store, category, product, store-catalog, inventory, cart, order, payment [KHQR/cash], payment-method, promotion, production, loyalty, notification, unit-of-measure, user, audit)"
+        ],
+        "links": {
+          "repo": "https://github.com/Thea-kakda/Sys_Smart_Cafe_Backend",
+          "api_docs": "./assets/CV/swagger.pdf"
+        },
+        "source": "index.html, assets/CV/swagger.pdf",
+        "keywords": ["backend api", "swagger", "openapi", "spring boot", "sys_smart_cafe_backend"],
+        "summary": {
+          "en": "**Smart Coffee & Bakery — Backend API** is built with **Java, Spring Boot, PostgreSQL, and REST API** (`OpenAPI 3.1` / Swagger). It handles auth/RBAC, catalog, inventory, cart, orders, KHQR & cash payments, promotions, loyalty points, production tickets, notifications, and audit logs. Repo: `github.com/Thea-kakda/Sys_Smart_Cafe_Backend`; API docs in `./assets/CV/swagger.pdf`.",
+          "km": "**Smart Coffee & Bakery — Backend API** អភិវឌ្ឍដោយ **Java, Spring Boot, PostgreSQL និង REST API** (មានឯកសារ `Swagger / OpenAPI 3.1`) សម្រាប់គាំទ្រការបញ្ជាទិញរបស់អតិថិជន, Staff POS, ការទូទាត់ KHQR/សាច់ប្រាក់, ប្រូម៉ូសិន, ពិន្ទុ Loyalty, ការផលិត និងសារពើភ័ណ្ឌ។ មានកូដលើ GitHub (`Sys_Smart_Cafe_Backend`) និងឯកសារ `./assets/CV/swagger.pdf`។"
+        }
+      },
+      {
+        "id": "cafe_customer_web",
+        "group": "featured_portfolio",
+        "name": "Café Customer Web App",
+        "role": "Frontend / Web Developer (Part of Smart Coffee & Bakery)",
+        "status": "Demo deployed on Vercel; source on GitHub.",
+        "stack": ["Next.js", "Responsive Design", "Web Development"],
+        "purpose": "Customer-facing café web application focused on browsing products and placing orders online smoothly.",
+        "features": ["Customer journey UI", "Online café ordering flow", "Responsive layout"],
+        "links": {
+          "demo": "https://smart-coffee-customer.vercel.app/",
+          "repo": "https://github.com/Thea-kakda/smart_coffee_Customer"
+        },
+        "source": "index.html",
+        "keywords": ["customer web", "customer app", "smart_coffee_customer", "storefront", "អតិថិជន"],
+        "summary": {
+          "en": "**Café Customer Web App** is built with **Next.js** and focuses on the customer browsing and online ordering experience. Live demo: `https://smart-coffee-customer.vercel.app/` · GitHub: `https://github.com/Thea-kakda/smart_coffee_Customer`.",
+          "km": "**Café Customer Web App** បង្កើតដោយ **Next.js** សម្រាប់អតិថិជនមើលមុខទំនិញ និងបញ្ជាទិញតាមអនឡាញ។ មាន Live Demo (`smart-coffee-customer.vercel.app`) និងកូដ GitHub (`smart_coffee_Customer`)។"
+        }
+      },
+      {
+        "id": "cafe_staff_pos",
+        "group": "featured_portfolio",
+        "name": "Café Staff POS Web App",
+        "role": "Frontend Developer (Part of Smart Coffee & Bakery)",
+        "status": "Developed; demo available upon request via the portfolio Contact section (no public demo URL listed).",
+        "stack": ["React.js", "Vite", "Responsive Design"],
+        "purpose": "Staff-facing point-of-sale web interface supporting café counter and order workflows.",
+        "features": ["POS order taking & checkout UI", "Staff workflow support", "Responsive tablet/desktop UI"],
+        "links": {
+          "request_demo": "#contact"
+        },
+        "source": "index.html",
+        "keywords": ["staff pos", "pos", "point of sale", "vite", "បុគ្គលិក"],
+        "summary": {
+          "en": "**Café Staff POS Web App** is built with **React.js** and **Vite** to support café staff point-of-sale workflows on a responsive interface. No public demo URL is published, and a demo can be requested through the portfolio Contact section.",
+          "km": "**Café Staff POS Web App** បង្កើតដោយ **React.js** និង **Vite** សម្រាប់ជំនួយការងារលក់នៅតុបុគ្គលិក (Point of Sale)។ គ្មានតំណភ្ជាប់ Live Demo សាធារណៈទេ ប៉ុន្តែអាចស្នើសុំមើល Demo តាមផ្នែក Contact បាន។"
+        }
+      },
+      {
+        "id": "java_inventory",
+        "group": "experience_and_academic",
+        "name": "Java Inventory Management System",
+        "period": "2026",
+        "role": "Java Developer (Personal Java Project)",
+        "status": "Completed console application with 44 automated tests passed.",
+        "stack": ["Java", "Object-Oriented Programming (OOP)", "CSV Data Handling", "Automated Testing (44 tests)"],
+        "purpose": "Manage products, categories, stock quantities, and inventory transactions cleanly in Java.",
+        "features": [
+          "Product and category management",
+          "Stock quantity updates and transaction tracking",
+          "CSV-based file persistence",
+          "44 automated tests verified on the portfolio"
+        ],
+        "links": {},
+        "source": "index.html",
+        "keywords": ["java inventory", "inventory management", "inventory", "csv", "44", "automated tests", "សារពើភ័ណ្ឌ"],
+        "summary": {
+          "en": "**Java Inventory Management System (2026)** is a personal **Java** console application applying **OOP** principles and **CSV-based data handling** to manage products, categories, stock quantities, and transactions, backed by **44 automated tests**.",
+          "km": "**Java Inventory Management System (២០២៦)** គឺជាកម្មវិធី Java console ផ្ទាល់ខ្លួន ដែលអនុវត្តគោលការណ៍ **OOP** និងការរក្សាទុកទិន្នន័យជា **CSV** សម្រាប់គ្រប់គ្រងផលិតផល ប្រភេទទំនិញ ចំនួនស្តុក និងប្រតិបត្តិការ ព្រមទាំងបានរត់ **តេស្តស្វ័យប្រវត្តិ ៤៤ ករណី** ដោយជោគជ័យ។"
+        }
+      },
+      {
+        "id": "mobile_cafe_rupp",
+        "group": "experience_and_academic",
+        "name": "Mobile Cafe App — RUPP Academic Team Project",
+        "period": "2026",
+        "role": "Team Lead / UI/UX & Requirements",
+        "status": "RUPP academic team project with an 8-member student team.",
+        "stack": ["UI/UX Design", "Figma", "Requirements Analysis", "Team Leadership"],
+        "purpose": "Design a mobile cafe ordering application and owner-side management experience as an academic team project at RUPP.",
+        "features": [
+          "Collaborated across an 8-member student team",
+          "Defined cafe workflows and project requirements",
+          "Created UI/UX concepts and Figma prototypes for customer & owner experiences"
+        ],
+        "links": {},
+        "source": "index.html",
+        "keywords": ["mobile cafe", "rupp", "team lead", "8-member", "eight-member", "academic team", "ក្រុមនិស្សិត"],
+        "summary": {
+          "en": "**Mobile Cafe App — RUPP Academic Team Project (2026)**: Working in an **8-member student team** at **RUPP**, Kakda served as **Team Lead / UI/UX & Requirements**, leading cafe workflow definition, requirements gathering, UI/UX concepts, and **Figma prototypes** for both customer and owner experiences.",
+          "km": "**Mobile Cafe App — គម្រោងក្រុមសិក្សានៅ RUPP (២០២៦)**៖ ក្នុងក្រុមនិស្សិត **៨ នាក់** នៅ **RUPP** Kakda មានតួនាទីជា **Team Lead / UI/UX & Requirements** ដោយរៀបចំលំហូរការងារហាងកាហ្វេ តម្រូវការប្រព័ន្ធ គំនិត UI/UX និង Figma Prototype។"
+        }
+      },
+      {
+        "id": "dashstack",
+        "group": "featured_portfolio",
+        "name": "DashStack — Admin Dashboard",
+        "role": "Frontend / Full-Stack UI Developer",
+        "status": "Live demo deployed on Vercel; source published on GitHub.",
+        "stack": ["Next.js", "React 18", "Laravel 10 (repo reference)", "Dashboard UI"],
+        "purpose": "An admin dashboard interface presenting business metrics, sales summaries, product/order navigation, and structured order data.",
+        "features": ["Business metrics & sales overview", "Product and order navigation", "Structured order management views"],
+        "links": {
+          "demo": "https://laravel-10-dashboard.vercel.app/",
+          "repo": "https://github.com/Thea-kakda/v0Next.js-react18-laravel-10-dashboard"
+        },
+        "source": "index.html",
+        "keywords": ["dashstack", "admin dashboard", "sales overview", "laravel-10-dashboard"],
+        "summary": {
+          "en": "**DashStack — Admin Dashboard** presents business metrics, sales summaries, product navigation, and structured order management. Live demo: `https://laravel-10-dashboard.vercel.app/` · GitHub: `https://github.com/Thea-kakda/v0Next.js-react18-laravel-10-dashboard`.",
+          "km": "**DashStack — Admin Dashboard** ជាផ្ទាំងគ្រប់គ្រងអាជីវកម្មដែលបង្ហាញទិន្នន័យសង្ខេប ការលក់ ការរុករកផលិតផល និងការគ្រប់គ្រងការបញ្ជាទិញ។ មាន Live Demo (`laravel-10-dashboard.vercel.app`) និងកូដ GitHub (`v0Next.js-react18-laravel-10-dashboard`)។"
+        }
+      },
+      {
+        "id": "shophub",
+        "group": "featured_portfolio",
+        "name": "ShopHub — E-commerce Storefront",
+        "role": "Frontend Developer",
+        "status": "Live demo deployed on Vercel; source published on GitHub.",
+        "stack": ["Next.js", "E-commerce UI", "Responsive Design"],
+        "purpose": "A responsive online shopping storefront focused on product discovery and clear shopping navigation.",
+        "features": ["Product search & category browsing", "Featured products & promotional sections", "Responsive storefront layout"],
+        "links": {
+          "demo": "https://v0-e-commerce-template-next-js.vercel.app/",
+          "repo": "https://github.com/Thea-kakda/front-e-commerce-template-next-js"
+        },
+        "source": "index.html",
+        "keywords": ["shophub", "e-commerce", "ecommerce", "storefront", "shop", "លក់ទំនិញ"],
+        "summary": {
+          "en": "**ShopHub — E-commerce Storefront** is a responsive **Next.js** shopping storefront with product search, category browsing, featured items, and promotions. Live demo: `https://v0-e-commerce-template-next-js.vercel.app/` · GitHub: `https://github.com/Thea-kakda/front-e-commerce-template-next-js`.",
+          "km": "**ShopHub — E-commerce Storefront** ជាគេហទំព័រហាងអនឡាញឆ្លើយតបល្អបង្កើតដោយ **Next.js** មានការស្វែងរកទំនិញ ការរុករកតាមប្រភេទ ទំនិញលេចធ្លោ និងប្រូម៉ូសិន។ មាន Live Demo (`v0-e-commerce-template-next-js.vercel.app`) និង GitHub (`front-e-commerce-template-next-js`)។"
+        }
+      },
+      {
+        "id": "kofe_uiux",
+        "group": "featured_portfolio",
+        "name": "KOFE — Café Ordering & Owner Management UI/UX",
+        "role": "UI/UX Designer",
+        "status": "UI/UX design & interactive prototype published on Figma.",
+        "stack": ["Figma", "Adobe Photoshop", "UI/UX Design", "Mobile Prototyping"],
+        "purpose": "Unite the customer mobile café ordering experience and owner-side management workflows in a single cohesive design concept.",
+        "features": ["Customer mobile ordering screens", "Owner management workflows", "Interactive Figma prototype"],
+        "links": {
+          "figma_design": "https://www.figma.com/design/pKhP9aOheH8HRAxFhe5Maw/Untitled?node-id=0-1&t=VuFgOZBT353hmckD-1"
+        },
+        "source": "index.html",
+        "keywords": ["kofe", "figma", "prototype", "ui/ux", "owner management"],
+        "summary": {
+          "en": "**KOFE — Café Ordering & Owner Management UI/UX** is a mobile café ordering and owner-management design concept crafted in **Figma** and **Adobe Photoshop**, connecting customer ordering flows with owner management workflows.",
+          "km": "**KOFE — Café Ordering & Owner Management UI/UX** ជាគំនិតរចនា UI/UX ដោយ **Figma** និង **Adobe Photoshop** ដែលភ្ជាប់បទពិសោធន៍បញ្ជាទិញរបស់អតិថិជនតាមទូរស័ព្ទជាមួយលំហូរការងាររបស់ម្ចាស់ហាង។"
+        }
+      },
+      {
+        "id": "personal_portfolio",
+        "group": "portfolio_meta",
+        "name": "Personal Portfolio Website",
+        "role": "Full-Stack Developer & Designer",
+        "status": "Published static portfolio on GitHub Pages with an optional FastAPI + Gemini backend.",
+        "stack": ["HTML5", "CSS3", "Vanilla JavaScript", "EN/KM i18n", "Chart.js", "Python FastAPI", "Google Gemini API", "Telegram Bot API"],
+        "purpose": "Present Kakda's verified profile, skills, interactive Developer Dashboard, certificate gallery, featured projects, bilingual chatbot, and contact workflow.",
+        "features": [
+          "English & Khmer localization (js/i18n.js)",
+          "Lazy-loaded Chart.js Developer Dashboard (4 visualizations)",
+          "Hybrid AI Chatbot (FastAPI + Gemini online mode + structured local KB mode)",
+          "Telegram-connected contact form API"
+        ],
+        "links": {
+          "website": "https://thea-kakda.github.io/"
+        },
+        "source": "index.html, backend/, js/",
+        "keywords": ["this website", "this portfolio", "portfolio website", "website", "fastapi", "chatbot", "គេហទំព័រ", "ផតហ្វូលីអូ"],
+        "summary": {
+          "en": "**Personal Portfolio Website** (`https://thea-kakda.github.io/`) is built with semantic **HTML5, CSS3, and modular Vanilla JavaScript** featuring full **English/Khmer i18n**, a lazy-loaded **Chart.js Developer Dashboard**, a **Python FastAPI + Gemini** assistant backend with **Local Knowledge fallback**, and a **Telegram** contact API.",
+          "km": "**Personal Portfolio Website** (`https://thea-kakda.github.io/`) បង្កើតដោយ **HTML5, CSS3 និង Vanilla JavaScript** រួមមានការប្តូរភាសា **អង់គ្លេស/ខ្មែរ**, ផ្ទាំងក្រាហ្វិក **Chart.js Developer Dashboard**, ឧបករណ៍ជំនួយ **FastAPI + Gemini AI** ដែលមានមុខងារ **Local Knowledge** និងទម្រង់ទំនាក់ទំនងភ្ជាប់ **Telegram**។"
+        }
+      },
+      {
+        "id": "cv_additional_projects",
+        "group": "cv_additional",
+        "name": "Additional Projects Listed on CV",
+        "role": "UI/UX Design & Back-End Practice",
+        "status": "Listed on CV (TheaKakda_CV.pdf.pdf); no public URLs published on portfolio cards.",
+        "stack": ["Figma (UI/UX concepts)", "Laravel 12", "PHP", "SQLite"],
+        "purpose": "Additional UI/UX design concepts and backend practice projects documented in Kakda's CV.",
+        "features": [
+          "UI/UX Design concepts: 7SEVEN Mobile, LaVita Bus, ZANDO",
+          "Back-End Development: 7SEVEN E-Com REST API built with Laravel 12, PHP, and SQLite"
+        ],
+        "links": {},
+        "source": "assets/CV/TheaKakda_CV.pdf.pdf",
+        "keywords": ["7seven", "lavita", "zando", "laravel 12", "cv project"],
+        "summary": {
+          "en": "On his CV (`TheaKakda_CV.pdf.pdf`), Kakda also lists UI/UX practice concepts (**7SEVEN Mobile**, **LaVita Bus**, **ZANDO**) and a **7SEVEN E-Com REST API** built with **Laravel 12, PHP, and SQLite** (separate from the 6 featured portfolio cards).",
+          "km": "នៅក្នុង CV (`TheaKakda_CV.pdf.pdf`) របស់គាត់ Kakda ក៏បានបញ្ជាក់គម្រោងហាត់អនុវត្តបន្ថែមដូចជា ការរចនា UI/UX (**7SEVEN Mobile**, **LaVita Bus**, **ZANDO**) និង **7SEVEN E-Com REST API** ដោយប្រើ **Laravel 12, PHP និង SQLite** (ដាច់ដោយឡែកពីគម្រោងលេចធ្លោទាំង ៦)។"
+        }
+      }
+    ]
+  },
+  "certificates": {
+    "policy": "Issue dates and external verification URLs contain conflicts or 'NEEDS USER INPUT' placeholders on the portfolio; report issuers, domains, and topics accurately without claiming unconfirmed issue dates or verification links.",
+    "items": [
+      { "name": "C / C++ & OOP", "issuer": "ETEC Center", "domain": "Programming", "topic": "Basic, Advanced C/C++, OOP and Project Courses" },
+      { "name": "Cisco Packet Tracer", "issuer": "ETEC Center", "domain": "Networking", "topic": "Basic Computer Networking & Configuration" },
+      { "name": "Hardware Specialist", "issuer": "ETEC Center", "domain": "Hardware / Systems", "topic": "Computer Networking & System Installation" },
+      { "name": "MikroTik MTCNA", "issuer": "ETEC Center", "domain": "Networking", "topic": "Advanced MikroTik RouterOS & Configuration" },
+      { "name": "UI/UX Design", "issuer": "ETEC Center", "domain": "UI/UX", "topic": "Advanced UX/UI Design & Project Prototyping" },
+      { "name": "Web Frontend", "issuer": "ETEC Center", "domain": "Programming", "topic": "HTML, CSS, JS, Vue.js & Modern Frameworks" },
+      { "name": "CCNA: Enterprise Networking, Security, and Automation", "issuer": "RUPP (Cisco Networking Academy)", "domain": "Networking", "topic": "Enterprise networking, security, and automation coursework" },
+      { "name": "Data Modeling", "issuer": "JomNumTech", "domain": "Database", "topic": "Database Design, Relationships & PostgreSQL" }
+    ],
+    "summary": {
+      "en": "Kakda lists **8 certificates** across Programming, Networking, Database, and UI/UX in the Certificate Gallery:\n- **ETEC Center**: C / C++ & OOP, Cisco Packet Tracer, Hardware Specialist, MikroTik MTCNA, UI/UX Design, Web Frontend\n- **RUPP (Cisco Networking Academy)**: CCNA: Enterprise Networking, Security, and Automation\n- **JomNumTech**: Data Modeling\n*(Note: Verification links are not yet published, and some certificate issue dates await final confirmation.)*",
+      "km": "Kakda មាន **វិញ្ញាបនបត្រ ៨** ក្នុងវិចិត្រសាល៖\n- **ETEC Center**: C / C++ & OOP, Cisco Packet Tracer, Hardware Specialist, MikroTik MTCNA, UI/UX Design, Web Frontend\n- **RUPP (Cisco Networking Academy)**: CCNA: Enterprise Networking, Security, and Automation\n- **JomNumTech**: Data Modeling\n*(សម្គាល់៖ តំណផ្ទៀងផ្ទាត់ និងកាលបរិច្ឆេទចេញផ្សាយមួយចំនួនកំពុងរង់ចាំការបញ្ជាក់បន្ថែម ទើបមិនទាន់បង្ហាញជាកាលបរិច្ឆេទផ្លូវការទេ។)*"
+    },
+    "keywords": ["cert", "certificate", "ccna", "mikrotik", "packet tracer", "hardware", "diploma", "វិញ្ញាបនបត្រ", "សញ្ញាបត្រ"]
+  },
+  "experience": {
+    "policy": "These are personal software projects, academic team work, and technical training — NOT paid full-time corporate employment.",
+    "summary": {
+      "en": "Kakda's verified experience consists of **personal/academic software projects and technical training** (not corporate employment):\n- **Full-Stack Developer — Smart Coffee & Bakery ERP** (`2026 — Present`, Personal Project): Spring Boot, Next.js, React, PostgreSQL, REST APIs, RBAC, Admin Dashboard, Staff POS, Customer Web App.\n- **Java Developer — Inventory Management System** (`2026`, Personal Java Project): Console app, OOP, CSV storage, 44 automated tests.\n- **Team Lead / UI/UX & Requirements — Mobile Cafe App** (`2026`, RUPP 8-member Academic Team Project): Cafe workflows, requirements, UI/UX, Figma prototypes.\n- **ETEC Center** (`2023–2025`): Training in UI/UX, Front-End, Back-End, and Networking.\n- **JomNumTech Online School** (`2025–2026`, Scholarship): Database Modeling, Java Programming, and continuing Python Programming.",
+      "km": "បទពិសោធន៍ដែលបានផ្ទៀងផ្ទាត់របស់ Kakda រួមមាន **គម្រោងផ្ទាល់ខ្លួន គម្រោងសិក្សា និងការបណ្ដុះបណ្ដាលបច្ចេកទេស**៖\n- **Full-Stack Developer — Smart Coffee & Bakery ERP** (`២០២៦ — បច្ចុប្បន្ន`, គម្រោងផ្ទាល់ខ្លួន): Spring Boot, Next.js, React, PostgreSQL, REST APIs, RBAC, Admin Dashboard, Staff POS និង Customer Web។\n- **Java Developer — Inventory Management System** (`២០២៦`, គម្រោង Java ផ្ទាល់ខ្លួន): កម្មវិធី console, OOP, CSV, តេស្តស្វ័យប្រវត្តិ ៤៤ ករណី។\n- **Team Lead / UI/UX & Requirements — Mobile Cafe App** (`២០២៦`, គម្រោងក្រុមនិស្សិត ៨ នាក់ នៅ RUPP): រៀបចំលំហូរការងារ និង Figma Prototype។\n- **ETEC Center** (`២០២៣–២០២៥`): វគ្គបណ្ដុះបណ្ដាល UI/UX, Front-End, Back-End និង Networking។\n- **JomNumTech Online School** (`២០២៥–២០២៦`, អាហារូបករណ៍): Database Modeling, Java Programming និងកំពុងបន្ត Python Programming។"
+    },
+    "keywords": ["experience", "work history", "background", "team lead", "បទពិសោធន៍", "ការងារ"]
+  },
+  "career_preferences": {
+    "open_to": ["Freelance projects", "Internships", "Junior Full-Stack / Backend / Frontend Developer", "Database / ERP Developer", "IT Support / Junior Network Engineering"],
+    "it_support_fit": {
+      "en": "Yes — Kakda's portfolio supports **IT Support and Junior Networking** roles alongside software development. He holds **ETEC** coursework in **Hardware Specialist (system installation), Cisco Packet Tracer, MikroTik MTCNA**, plus **RUPP Cisco NetAcad CCNA (Enterprise Networking, Security & Automation)**, and works with **Linux, Wireshark, EVE-NG, subnetting, and NAT**.",
+      "km": "បាទ/ចាស — ក្រៅពីការអភិវឌ្ឍន៍កម្មវិធី Kakda ក៏ស័ក្តិសមសម្រាប់តួនាទី **IT Support និងបណ្ដាញកុំព្យូទ័រ (Networking)** ផងដែរ ដោយគាត់បានសិក្សា **Hardware Specialist (ការដំឡើងប្រព័ន្ធ), Cisco Packet Tracer, MikroTik MTCNA** នៅ ETEC, **CCNA** នៅ RUPP (Cisco NetAcad) និងមានចំណេះដឹង **Linux, Wireshark, EVE-NG, Subnetting និង NAT**។"
+    },
+    "freelance_summary": {
+      "en": "Yes — Kakda is **open for Freelance projects, Internships, and Junior roles** in Full-Stack Development, Backend/API engineering, Database Design, UI/UX, or IT Support / Networking. You can reach him at `theakakda60@gmail.com` or through the **Contact** section.",
+      "km": "បាទ/ចាស — Kakda បើកចំហសម្រាប់ **Freelance, Internship និងតួនាទី Junior** ផ្នែកអភិវឌ្ឍន៍ Full-Stack, Backend/API, រចនាមូលដ្ឋានទិន្នន័យ, UI/UX ឬ IT Support / បណ្ដាញ។ អ្នកអាចទាក់ទងតាមអ៊ីមែល `theakakda60@gmail.com` ឬទម្រង់ **Contact** លើទំព័រ។"
+    },
+    "keywords": ["freelance", "hire", "available", "internship", "junior", "it support", "support", "network engineer", "role", "position", "ការងារ", "ហ្វ្រីឡែន", "ជួល", "ទំនេរ"]
+  },
+  "contact": {
+    "verified": {
+      "email": "theakakda60@gmail.com",
+      "location": "Phnom Penh, Cambodia",
+      "contact_form": "#contact",
+      "cv_download": "assets/CV/TheaKakda_CV.pdf.pdf",
+      "portfolio_url": "https://thea-kakda.github.io/"
+    },
+    "unconfirmed_excluded": [
+      "Phone number (must NOT be shared in chatbot replies)",
+      "Main GitHub profile URL (footer link needs confirmation; individual project GitHub repos under github.com/Thea-kakda/* are verified on project cards)",
+      "Telegram URL (placeholder needs confirmation)",
+      "LinkedIn URL (placeholder needs confirmation)",
+      "Certificate verification URLs & conflicting issue dates"
+    ],
+    "summary": {
+      "en": "You can contact **Thea Kakda** via:\n- **Email**: `theakakda60@gmail.com`\n- **Contact Form**: Use the **Get in Touch** section on this page (`#contact`)\n- **CV**: Download via the **Download CV** button (`assets/CV/TheaKakda_CV.pdf.pdf`)\n*(Note: Phone number and main Telegram/LinkedIn profile links are intentionally omitted until confirmed.)*",
+      "km": "អ្នកអាចទំនាក់ទំនង **Thea Kakda** តាមរយៈ៖\n- **អ៊ីមែល (Email)**៖ `theakakda60@gmail.com`\n- **ទម្រង់ទំនាក់ទំនង**៖ ប្រើប្រាស់ផ្នែក **តភ្ជាប់ (Contact)** នៅលើទំព័រនេះ (`#contact`)\n- **CV**៖ ទាញយកតាមប៊ូតុង **ទាញយក CV** (`assets/CV/TheaKakda_CV.pdf.pdf`)\n*(សម្គាល់៖ លេខទូរស័ព្ទ និងតំណគណនី Telegram/LinkedIn មិនត្រូវបានបង្ហាញក្នុងការជជែកទេ រហូតដល់មានការបញ្ជាក់ផ្លូវការ។)*"
+    },
+    "keywords": ["contact", "email", "reach", "telegram", "linkedin", "phone", "cv", "resume", "ទំនាក់ទំនង", "អ៊ីមែល", "លេខទូរស័ព្ទ", "តភ្ជាប់"]
+  },
+  "faq": [
+    {
+      "id": "strongest_areas",
+      "keywords": ["strongest", "best at", "strength", "focus", "specialty", "ខ្លាំង", "ជំនាញខ្លាំង"],
+      "en": "Based on verified projects and training, Kakda's strongest focus areas are **Full-Stack Web & ERP Development** (Java/Spring Boot, Next.js/React, PostgreSQL), **Database Design & Modeling** (ERD, DBML, Normalization, SQL optimization), **UI/UX Prototyping** (Figma), and **Networking Foundations** (Cisco CCNA coursework, MikroTik, Linux, Wireshark).",
+      "km": "ផ្អែកលើគម្រោង និងការបណ្ដុះបណ្ដាលដែលបានផ្ទៀងផ្ទាត់ ផ្នែកខ្លាំងរបស់ Kakda គឺ **ការអភិវឌ្ឍន៍ Web Full-Stack និងប្រព័ន្ធ ERP** (Java/Spring Boot, Next.js/React, PostgreSQL), **ការរចនាមូលដ្ឋានទិន្នន័យ** (ERD, DBML, Normalization, SQL), **ការរចនា UI/UX** (Figma) និង **មូលដ្ឋានបណ្ដាញកុំព្យូទ័រ** (Cisco CCNA, MikroTik, Linux, Wireshark)។"
+    },
+    {
+      "id": "training_distinction",
+      "keywords": ["difference", "etec", "jomnumtech", "training", "school", "ខុសគ្នា", "វគ្គសិក្សា", "បណ្ដុះបណ្ដាល"],
+      "en": "**ETEC Center** (`2023–2025`) and **JomNumTech Online School** (`2025–2026`, scholarship-supported) are two **separate** institutions:\n- **ETEC Center (2023–2025)**: UI/UX Design, Front-End Development, Back-End Development, and Networking.\n- **JomNumTech Online School (2025–2026)**: Database Modeling, Java Programming, and continuing Python Programming.",
+      "km": "**ETEC Center** (`២០២៣–២០២៥`) និង **JomNumTech Online School** (`២០២៥–២០២៦`, អាហារូបករណ៍) គឺជាស្ថាប័នបណ្ដុះបណ្ដាល **២ ផ្សេងគ្នា**៖\n- **ETEC Center (២០២៣–២០២៥)**៖ រៀន UI/UX Design, Front-End Development, Back-End Development និង Networking។\n- **JomNumTech Online School (២០២៥–២០២៦)**៖ រៀន Database Modeling, Java Programming និងកំពុងបន្ត Python Programming។"
+    },
+    {
+      "id": "languages_programming",
+      "keywords": ["programming language", "programming languages", "languages do you know", "coding language", "ភាសាសរសេរកម្មវិធី", "ភាសាកម្មវិធី"],
+      "en": "Kakda works with **Java** (Spring Boot & console OOP), **PHP** (Laravel), **JavaScript & TypeScript** (Next.js, React, Vue.js), **SQL** (PostgreSQL, MySQL, SQL Server, SQLite), **C / C++** (OOP coursework), and is currently continuing **Python Programming** at JomNumTech.",
+      "km": "ភាសាសរសេរកម្មវិធីដែល Kakda ប្រើប្រាស់រួមមាន **Java** (Spring Boot និង OOP), **PHP** (Laravel), **JavaScript និង TypeScript** (Next.js, React, Vue.js), **SQL** (PostgreSQL, MySQL, SQL Server, SQLite), **C / C++** (វគ្គ OOP) និងកំពុងបន្តរៀន **Python** នៅ JomNumTech។"
+    }
+  ],
+  "not_available": {
+    "en": "I don't have verified information about that in Thea Kakda's portfolio. You can ask about his education (RUPP, ETEC, JomNumTech), technical skills, projects (Smart Coffee & Bakery ERP, Java Inventory, Mobile Cafe App, DashStack, ShopHub, KOFE), certificates, or public email contact.",
+    "km": "ខ្ញុំមិនមានព័ត៌មានដែលបានផ្ទៀងផ្ទាត់អំពីរឿងនេះនៅក្នុង Portfolio របស់ Thea Kakda ទេ។ អ្នកអាចសួរអំពីការសិក្សា (RUPP, ETEC, JomNumTech) ជំនាញបច្ចេកទេស គម្រោងនានា (Smart Coffee & Bakery ERP, Java Inventory, Mobile Cafe App, DashStack, ShopHub, KOFE) វិញ្ញាបនបត្រ ឬអ៊ីមែលទំនាក់ទំនងបាន។"
+  }
+}

@@ -127,6 +127,15 @@
       "projects.title": "Featured Projects",
       "projects.lead": "A selection of web development, UI/UX design, and backend API projects showcasing practical design and engineering work.",
 
+"projects.filter.label": "Filter projects",
+"projects.filter.all": "All",
+"projects.filter.frontend": "Frontend",
+"projects.filter.backend": "Backend",
+"projects.filter.uiux": "UI/UX",
+"projects.filter.ecommerce": "E-commerce",
+"projects.filter.dashboard": "Dashboard",
+"projects.filter.pos": "POS",
+
       "projects.p1.title": "DashStack — Admin Dashboard",
       "projects.p1.desc": "An admin dashboard interface presenting business metrics, sales summaries, product and order navigation, and structured order information.",
       "projects.p1.alt": "DashStack admin dashboard showing business metrics and sales information",
@@ -349,6 +358,15 @@
       /* projects */
       "projects.title": "គម្រោងសំខាន់ៗ",
       "projects.lead": "ជ្រើសរើសគម្រោង Web Development, UI/UX Design និង Backend API ដែលបង្ហាញពីសមត្ថភាពក្នុងការរចនា និងអភិវឌ្ឍន៍ប្រព័ន្ធ។",
+
+"projects.filter.label": "ត្រងគម្រោង",
+"projects.filter.all": "ទាំងអស់",
+"projects.filter.frontend": "Frontend",
+"projects.filter.backend": "Backend",
+"projects.filter.uiux": "UI/UX",
+"projects.filter.ecommerce": "E-commerce",
+"projects.filter.dashboard": "Dashboard",
+"projects.filter.pos": "POS",
 
       "projects.p1.title": "DashStack — ផ្ទាំងគ្រប់គ្រងអ្នកគ្រប់គ្រង",
       "projects.p1.desc": "ផ្ទាំងគ្រប់គ្រង Admin ដែលបង្ហាញទិន្នន័យសំខាន់ៗរបស់អាជីវកម្ម សេចក្តីសង្ខេបការលក់ ការរុករកផលិតផល និងការបញ្ជាទិញ ព្រមទាំងតារាងព័ត៌មានការបញ្ជាទិញ។",

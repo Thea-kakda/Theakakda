@@ -521,11 +521,26 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-head"><div><span class="eyebrow">07</span><h2 data-i18n="projects.title">Featured Work</h2>
-          <p class="lead" data-i18n="projects.lead">Two near-duplicate workspace cards were merged; unverifiable/ambiguous links are marked NEEDS USER INPUT.</p></div></div>
-            <div class="projects-grid">
-
+          <p class="lead" data-i18n="projects.lead">A selection of web development, UI/UX design, and backend API projects showcasing practical design and engineering work.</p></div></div>
+            <div
+              id="project-filter-tabs"
+              class="filter-tabs"
+              role="group"
+              aria-label="Filter projects"
+              aria-controls="projects-grid"
+              data-i18n-aria-label="projects.filter.label"
+            >
+              <button class="filter-tab project-filter-tab" type="button" data-filter="all" aria-pressed="true" data-i18n="projects.filter.all">All</button>
+              <button class="filter-tab project-filter-tab" type="button" data-filter="frontend" aria-pressed="false" data-i18n="projects.filter.frontend">Frontend</button>
+              <button class="filter-tab project-filter-tab" type="button" data-filter="backend" aria-pressed="false" data-i18n="projects.filter.backend">Backend</button>
+              <button class="filter-tab project-filter-tab" type="button" data-filter="uiux" aria-pressed="false" data-i18n="projects.filter.uiux">UI/UX</button>
+              <button class="filter-tab project-filter-tab" type="button" data-filter="ecommerce" aria-pressed="false" data-i18n="projects.filter.ecommerce">E-commerce</button>
+              <button class="filter-tab project-filter-tab" type="button" data-filter="dashboard" aria-pressed="false" data-i18n="projects.filter.dashboard">Dashboard</button>
+              <button class="filter-tab project-filter-tab" type="button" data-filter="pos" aria-pressed="false" data-i18n="projects.filter.pos">POS</button>
+            </div>
+            <div class="projects-grid" id="projects-grid">
               <!-- 1. DashStack Admin Dashboard -->
-              <article class="project-card panel" data-reveal>
+              <article class="project-card panel" data-categories="frontend dashboard" data-reveal>
                 <div class="media">
                   <!-- Add the correct DashStack screenshot at this path. -->
                   <img
@@ -578,7 +593,7 @@
               </article>
 
               <!-- 2. ShopHub E-commerce -->
-              <article class="project-card panel" data-reveal data-delay="1">
+              <article class="project-card panel" data-categories="frontend ecommerce" data-reveal data-delay="1">
                 <div class="media">
                   <img
                     src="./assets/projects/shophub.png"
@@ -631,7 +646,7 @@
               </article>
 
               <!-- 3. KOFE UI/UX -->
-              <article class="project-card panel" data-reveal data-delay="2">
+              <article class="project-card panel" data-categories="uiux" data-reveal data-delay="2">
                 <div class="media">
                   <img
                     src="./assets/projects/kofe.png"
@@ -686,7 +701,7 @@
               </article>
 
               <!-- 4. Smart Coffee & Bakery Backend API -->
-              <article class="project-card panel" data-reveal data-delay="3">
+              <article class="project-card panel" data-categories="backend" data-reveal data-delay="3">
                 <div class="media">
                   <img
                     src="./assets/projects/smartcofe.png"
@@ -744,7 +759,7 @@
               </article>
 
               <!-- 5. Café Customer Web App -->
-              <article class="project-card panel" data-reveal data-delay="4">
+              <article class="project-card panel" data-categories="frontend" data-reveal data-delay="4">
                 <div class="media">
                   <img
                     src="./assets/projects/cafe-customer.png"
@@ -802,7 +817,7 @@
 
 
               <!-- 6. Café Staff POS Web App -->
-              <article class="project-card panel" data-reveal data-delay="5">
+              <article class="project-card panel" data-categories="frontend pos" data-reveal data-delay="5">
                 <div class="media">
                   <img
                     src="./assets/projects/Pos.png"
@@ -835,6 +850,8 @@
                   <div class="foot">
                     <a
                       href="https://github.com/Thea-kakda/Smart_cofe_pos"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       class="link-arrow"
                     >
                       <span data-i18n="projects.viewSource">
